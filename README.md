@@ -30,7 +30,7 @@ The dashboard helps stakeholders track **sales performance, customer ordering be
 
 | File | Description |
 |------|-------------|
-| ![Dashboard](/Dashboard/Dashboard.png) | Primary dashboard |
+| ![Dashboard](/Dashboard/Dashboard.png) | Dashboard |
 | ![/Relationship](/Dashboard/Relationship.png) | Power BI data model schema (ERD) |
 
 ---
@@ -69,6 +69,7 @@ Made with by **Kesar Bareliwala**
 [LinkedIn Profile](https://www.linkedin.com/in/kesar-bareliwala-467b472a8)
 
 ---
+
 
 
 
